@@ -1,4 +1,6 @@
 # Organization
+> Who has which role during the project production
+
 > ### Shinpei Takeda
 >> He is the primary stakeholder of the project.
 >>
