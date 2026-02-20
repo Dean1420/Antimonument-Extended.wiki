@@ -8,6 +8,9 @@
 > The scripts within this section should be generic scripts that are not only designed for use
 > within a specific system.
 
+## Organization
+> Who has which roles during the project production period
+
 ## Project Structure
 > The "Project Structure" page explains how the architecture of the project as a whole.
 > This section of the wiki will help you find information more quickly  within the project.
