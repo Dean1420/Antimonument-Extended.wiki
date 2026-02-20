@@ -197,6 +197,10 @@
 
 > Ask for help if necessary
 
+> Separate concerns and keep it simple, don't over complicate things.
+
+> Keep everything as human readable as possible
+
 ## Unity
 > Structure the Project in the hierarchy window and cluster using
 > parent objects and visual separators to make reading, reorganizing
