@@ -131,7 +131,7 @@
 >> secondary stakeholders that also need to be included in the discussions.
 
 > ### Secondary Stakeholders
->> The following people are secondary stakeholder: Prof. Dr. Jens Herder,
+>> The following people are secondary stakeholders: Prof. Dr. Jens Herder,
 >> Dr. Naoko Tamura-Förster, Prof. Dr. Kathrin Maurer, Nana Tazuke-Steiniger
 
 > ### Prof Dr. Jens Herder
