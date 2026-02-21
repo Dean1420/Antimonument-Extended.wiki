@@ -15,8 +15,8 @@
 > ## Secondary Stakeholders
 > The following people are secondary stakeholders: Prof. Dr. Jens Herder,
 > Dr. Naoko Tamura-Förster, Prof. Dr. Kathrin Maurer, Nana Tazuke-Steiniger
-> ![](https://github.com/user-attachments/assets/86accef9-7d9b-4cd5-844c-6136db91b90a "Nana Tazuke-Steiniger")
-> ![](https://github.com/user-attachments/assets/2a3ab08c-d11e-4bdf-bc5e-52fa7486686d "Prof. Dr. Kathrin Maurer")
+![](https://github.com/user-attachments/assets/86accef9-7d9b-4cd5-844c-6136db91b90a "Nana Tazuke-Steiniger")
+![](https://github.com/user-attachments/assets/2a3ab08c-d11e-4bdf-bc5e-52fa7486686d "Prof. Dr. Kathrin Maurer")
 
 > ## Prof Dr. Jens Herder
 > He is the Product Owner of the Project
