@@ -10,15 +10,13 @@
 >>
 >> Depending on other members active during the project there may be
 >> secondary stakeholders that also need to be included in the discussions.
-> []!(https://github.com/user-attachments/assets/25612c2b-cf03-471c-9ca9-27f1b9b1b49c "Shinpei Takeda")
-
-
+> ![](https://github.com/user-attachments/assets/25612c2b-cf03-471c-9ca9-27f1b9b1b49c "Shinpei Takeda")
 
 > ## Secondary Stakeholders
 >> The following people are secondary stakeholders: Prof. Dr. Jens Herder,
 >> Dr. Naoko Tamura-Förster, Prof. Dr. Kathrin Maurer, Nana Tazuke-Steiniger
 > ![](https://github.com/user-attachments/assets/86accef9-7d9b-4cd5-844c-6136db91b90a "Nana Tazuke-Steiniger")
-> ![](https://github.com/user-attachments/assets/dfa80f2c-097c-40af-91e5-c9b4bcd1f8bd "Kathrin Maurer")
+> ![](https://github.com/user-attachments/assets/2a3ab08c-d11e-4bdf-bc5e-52fa7486686d "Prof. Dr. Kathrin Maurer")
 
 > ## Prof Dr. Jens Herder
 >> He is the Product Owner of the Project
@@ -34,8 +32,7 @@
 >>
 >> If he deems it necessary he can intervene anywhere in the project to
 >> ensure the project quality
-> ![](https://github.com/user-attachments/assets/3a5c9963-bf0c-4db8-8ca2-c81aca9d7bcb "Prof. Dr. Jens Herder")
-
+> <img src="https://github.com/user-attachments/assets/3a5c9963-bf0c-4db8-8ca2-c81aca9d7bcb" alt="Prof. Dr. Jens Herder" width="300">
 
 > ## Scrum Master / Project Lead
 >> Depending on the student members count for the project period, one
