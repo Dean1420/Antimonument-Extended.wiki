@@ -16,7 +16,7 @@ Assets <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Settings (Project Settings)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
-&nbsp;&nbsp;&nbsp;-> Shaders (General Purpose)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Shaders (General Purpose)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> Systems (Mostly closed components with all the scripts and other files clustered together)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
