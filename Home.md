@@ -12,9 +12,7 @@
 > Who has which roles during the project production period
 
 ## Project Structure
-> The "Project Structure" page explains how the architecture of the project as a whole.
-> This section of the wiki will help you find information more quickly  within the project.
-> Furthermore it can serve as a quick overview of what already exists within the project.
+> Quick overview of the general folder Structure .
 
 ## Styleguide
 > The "Styleguide" page explains how you should extend the project.
