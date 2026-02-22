@@ -140,6 +140,8 @@
 ## Workflow Habits
 > Test and clean up (refactor) before merging
 
+> Only commit correctly working code
+
 > Communicate problems and potential problems early
 
 > Save resources that you used and link them in the documentation
