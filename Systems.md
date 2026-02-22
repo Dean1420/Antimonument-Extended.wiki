@@ -223,6 +223,7 @@
 > Depending on the script you may need to call some setup and cleanup Methods.
 >> #### ReplaceIcon
 >> Replaces the current icon sprite.
+>>
 >> You need to manually call: Replace, Reset
 >>
 >> ![](https://github.com/user-attachments/assets/fd3ee6df-29de-4ff5-bd9c-b1011de84d4c)
@@ -230,6 +231,7 @@
 >
 >> #### ReplaceText
 >> Replaces the current text.
+>>
 >> You need to manually call: Replace, Reset
 >>
 >> ![](https://github.com/user-attachments/assets/c48bcb04-ba3a-4062-85cc-c6bee07510ab)
@@ -240,7 +242,8 @@
 >> ![](https://github.com/user-attachments/assets/81902828-34c7-4c08-b374-9b9df352e808)
 >
 >> #### ReplaceOnRaycast
-> A raycast is shoot and if hits a target object, the sprite is replaced
+>> A raycast is shoot and if hits a target object, the sprite is replaced
+>>
 >> You need to manually call: ReplaceTooltipOrDefault, ToggleRaycast, Reset
 >>
 >> ![](https://github.com/user-attachments/assets/aa905131-0e60-4683-9dfb-ec67ad73dd75)
