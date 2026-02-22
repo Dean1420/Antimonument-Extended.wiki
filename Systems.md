@@ -11,13 +11,88 @@
 <br>
 [Tooltips](#tooltips)
 
+
+
+
+
+
+
 ## DecalGun
 
+
+
+
+
+
+
 ## GLBExportArea
+> All objects present within a specified area will be stored in an GLTF file during runtime.
+> The objects require colliders to be detectable.
+
+> ### How to use it
+> You need to assign the "GLBExportFromArea" script to an object that can trigger its "Export" Function.
+> Afterwards you need to create an box object and disable its mesh renderer and add a box collider.
+> The box will server as bounding box, all objects within the bounds will get exportet as part of the GLB file.
+>
+>![](https://github.com/user-attachments/assets/bebc2e3a-17b1-4dc6-8b67-655bb5f353b0)
+> Assign this box inside the inspector to the corresponding variable of the export script.
+>
+> ![](https://github.com/user-attachments/assets/e4372c1c-c300-4808-b683-d6b17910dd5c)
+
+
+> ### How it works
+>> 1. First all objects that have a collider and are within the bounding box are collected.
+>> This is done by utilizing an overlap-box.
+>>  An overlap-box works like an raycast, but unlike an raycast, the checked area has a box shape.
+>>
+>> ![](https://github.com/user-attachments/assets/e89fd008-d54c-4554-92e1-c198e04769ac)
+>
+>> 2. Because of the parent and child object hierarchy there can occur some position and rotation
+>> errors if we use the glb export without any preprocessing.
+>> The preprocessing creates a temporary scene root object which will server as relative position anchor
+>> for all the exported objects
+>>
+>> ![](https://github.com/user-attachments/assets/523a3b2d-7422-42ee-8898-253f7ffcbf08)
+>>
+>> By assigning the objects we want to export as direct child of this temporary scene root, we 
+>> are able to prevent any position and rotation offsets from occuring.
+>>
+>> ![](https://github.com/user-attachments/assets/3b41ed12-2493-4581-a339-cab910c78243)
+>
+>> 3. Now the scene root can be used to export all objects as glb file.
+>>
+>> ![](https://github.com/user-attachments/assets/e68df5b6-346e-49e4-834a-03b689a00bb2)
+>
+>> 4. After the export we need to reassign the original parent objects to the child objects.
+>>
+>> ![](https://github.com/user-attachments/assets/8d429e08-8151-4318-a578-14e74e3b2328)
+
+
+> ### Ressources
+> [The repository containing the GLTF Library used for the export](https://github.com/KhronosGroup/UnityGLTF)
+> [A web based 3D-Model viewer that does not require a login](https://modelviewer.dev/editor/)
+
+
+
+
+
+
 
 ## ObjectSlicer
 
+
+
+
+
+
+
 ## PaintGun
+
+
+
+
+
+
 
 ## PolaroidCamera
 > The polaraoid camera is an grabable object that the player can use to take images of the envrionment.
@@ -67,5 +142,11 @@
 > [How to create a polaroid camera in Unity](https://www.youtube.com/watch?v=8LrTtfZedOk)
 > <br>
 > [How to use Render Textures in Unity](https://www.youtube.com/watch?v=h5T83Ctp4PA)
+
+
+
+
+
+
 
 ## Tooltips
