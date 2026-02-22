@@ -204,5 +204,17 @@
 >>
 >> ![](https://github.com/user-attachments/assets/9907db76-ee9e-44d7-84e0-0c0f842f7c04)
 
+> ### Options
+> There are many ways to interact with tooltips.
+> If you want the the tooltips to correctly follow an object, the easiest way to do so
+> is to make them a child object of that object.
+> This can be used to easily implement controller tooltips.
+> It is recommended that you don't scatter them all over the place and have a system to
+> their placement, so other people can easily find them.
+> For the controller you should position them under a shared parent object under the 
+> controller visuals.
+>
+> ![](https://github.com/user-attachments/assets/a69ab4e1-f37c-43a8-9cf4-bf25cee691ec)
+
 > ### Resources
 >> [How to create a tooltip from scratch](https://youtu.be/xyoswWxj_6o?si=346iu3P61JfO8Hxr)
