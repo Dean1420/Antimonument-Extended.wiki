@@ -18,6 +18,16 @@
 
 
 ## DecalGun
+> ### How to use it
+
+> ### How it works
+>> 1.
+>>
+>
+>> 2.
+>>
+
+> ### Resources
 
 
 
@@ -70,6 +80,7 @@
 
 > ### Ressources
 > [The repository containing the GLTF Library used for the export](https://github.com/KhronosGroup/UnityGLTF)
+> <br>
 > [A web based 3D-Model viewer that does not require a login](https://modelviewer.dev/editor/)
 
 
@@ -79,6 +90,16 @@
 
 
 ## ObjectSlicer
+> ### How to use it
+
+> ### How it works
+>> 1.
+>>
+>
+>> 2.
+>>
+
+> ### Resources
 
 
 
@@ -87,6 +108,16 @@
 
 
 ## PaintGun
+> ### How to use it
+
+> ### How it works
+>> 1.
+>>
+>
+>> 2.
+>>
+
+> ### Resources
 
 
 
@@ -150,3 +181,13 @@
 
 
 ## Tooltips
+> ### How to use it
+
+> ### How it works
+>> 1.
+>>
+>
+>> 2.
+>>
+
+> ### Resources
