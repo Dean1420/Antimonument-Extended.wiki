@@ -181,13 +181,28 @@
 
 
 ## Tooltips
+> The tooltips are texts or images that help the user understand a specific context.
+> The tooltips alwyas rotate to the HMD, so the user always see the front of them.
+>
+>![](https://github.com/user-attachments/assets/3c8fe0c4-78f0-4b62-bb2a-25fc3d1913eb)
+
+
 > ### How to use it
+> Tooltips are simple in their structure, you you need to drag and drop the tooltip wherever you want
+> and adjust its starting point (A) and end point (B) as well ass change the text or icon to your desired
+> content.
+> ![](https://github.com/user-attachments/assets/f62889ec-5368-4e06-885f-2f639ca9834f)
+
 
 > ### How it works
->> 1.
+>> 1. The tooltip renders a line between  the point A and B
 >>
+>> ![](https://github.com/user-attachments/assets/7361d6ca-72a2-4fc2-9f92-9d6f16ce0aca)
 >
->> 2.
+>> 2. The Point B is rotatet to the direction of the player. 
+>> All the child objects will also get rotatet as a result.
 >>
+>> ![](https://github.com/user-attachments/assets/9907db76-ee9e-44d7-84e0-0c0f842f7c04)
 
 > ### Resources
+>> [How to create a tooltip from scratch](https://youtu.be/xyoswWxj_6o?si=346iu3P61JfO8Hxr)
