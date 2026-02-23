@@ -92,13 +92,46 @@
 
 
 ## MovingStatueArms
+> The Nagasaki statue is set up with a rig.
+> This rig tracks the player movement during runtime and acts like an mirrors to the movements
+> of the player's controllers.
+>
+> ![](https://github.com/user-attachments/assets/e4b0983b-86b9-4b2b-9835-0532af567c60)
+>
+> ![](https://github.com/user-attachments/assets/24c9c088-36e4-495c-884f-0f5c91c2fd05)
+
 
 > ### How to use it
+>> 1. Drag and drop the animation rigged statue prefab into the scene.
+>
+>> 2. Drag and drop the "Statue Control Area" prefab into the scene.
+>
+>> 3. Within the XR-Origin create the empty child object VR target reference points for the tracking.
+>> It is necessary to add a collider to the controller VR targets.
+>>
+>> ![](https://github.com/user-attachments/assets/7aad984f-1bb6-481b-9127-fe4d2b51d5fa)
+>
+>> 4. Afterwards fill the scripts attached the Platform object
+>>
+>> ![](https://github.com/user-attachments/assets/ec69e808-7be0-4a45-818c-de9cb5067402)
+>
+>> 5. During gameplay: If the player enters the platform and presses the trigger button, the arms
+>> of the statue are repositioned. 
 
 > ### How it works
+>> 1. The rig is using the animation rigging unity provides.
+>> This way you can use inverse kinematics to reposition 3 bones based on a target point.
+>> ![](https://github.com/user-attachments/assets/4644e432-a84d-4e1a-8de8-21aa8d0fd3bb)
+>
+>> 2. The target get repositioned based on the players controllers.
+>> For this the vector between the HMD transform and controller transform is calculated.
+>
+>> 3. Afterwards the HMD-Controller-Vector is scaled, rotated and offset based on pre-configured offsets
+>> ![](https://github.com/user-attachments/assets/77d00b30-49a3-4ff5-ba39-4163c4cb7cc8)
+
 
 > ### Rersources
-> [How to set up animation rigging for a rig](https://youtu.be/v47lmqfrQ9s?si=8IrPz4VIG2z2xpPg)
+> [How to set up animation rigging for a rig in Unity](https://youtu.be/v47lmqfrQ9s?si=8IrPz4VIG2z2xpPg)
 
 
 
