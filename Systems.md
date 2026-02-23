@@ -90,32 +90,90 @@
 
 
 ## ObjectSlicer
+> Slicing objects into smaller objects.
+
 > ### How to use it
+> First you need to set up the slicer by defining a "Sliceable" Layer
+>
+> ![](https://github.com/user-attachments/assets/df27c0e9-30e4-49fb-ac13-100370d0f682)
+>
+> To slice objects you need to to apply a mesh and a collider to them.
+> Afterwards you set their Unity layer to "Sliceable"
+>
+> ![](https://github.com/user-attachments/assets/9ed0fbb3-9af8-4593-9363-85f1d11b3bf1)
 
 > ### How it works
->> 1.
->>
+>> 1. The slicer interacts only with objects on the layer used for sliceable objects.
+>> If an object was hit is determined between a linecast between two points.
 >
->> 2.
->>
+>> 2. If an object was hit, a plane is necessary to determine how to cut the object.
+>> This plane can be constructed by using its normal vector, which is calculated by the cross
+>> product of the linecast vector and a velocity vector.
+>> The vector spanned by the two linecast points is the linecast vector.
+>> The velocity vector determines the vector for the movement direction of the sword.
+>
+>> 3. The library cuts the object where the plane and object intersect.
+>> As a result two new objects are created from the original Object.
+>
+>> 4. The new Objects are set up properly.
+>
+>> The original object gets destroyed.
 
 > ### Resources
-
-
+> [The Library used for the slicing was EzySlice](https://github.com/DavidArayan/ezy-slice)
+> <br>
+> [How to Setup EzySlice](https://www.youtube.com/watch?v=GQzW6ZJFQ94)
 
 
 
 
 
 ## PaintGun
+> Paint on objects
+>
+> ![](https://github.com/user-attachments/assets/2c6e1e60-94aa-4236-8ff4-1472c1977107)
+
+
 > ### How to use it
+> You need to assign need to add the objects that should be paintable to the list
+> of paintable objects and insert the other components such as the color picker into
+> the correct spot.
+>
+> ![](https://github.com/user-attachments/assets/1b612a7c-6ff7-4100-93e1-2354cd216317)
+>
+> You can change the paint color by hovering over the color you want, on the color picker object
+> an the paint to select the color
+>
+> ![]https://github.com/user-attachments/assets/f63a0397-b27c-4946-948f-580b417d7c69)
+>
+> The paint gun pointer needs a pointer object and the particle effect from the paint gun to determine
+> the direction the paintgun is pointing.
+>
+> ![](https://github.com/user-attachments/assets/cbe7529a-1f7b-45b7-a7fc-d8e02b8a37a9)
+
 
 > ### How it works
->> 1.
->>
+>> 1. A raycast is shot from the direction of the particle system to find objects.
 >
->> 2.
+>> 2. After an object was found it is check if it is in the list of paintable objects.
+>
+>> 3. If it is paintable the texture is copied and cached so the texture can still be reset to original.
+>> Then the copied texture is set as active texture.
+>
+>> 4. Then the raycast position is used to retrieve the UV-coordinates, which enables us to
+>> directly map each 3D hitpoint to an corresponding pixel on the texture.
+>
+>> 5. Using the circle equation the area around the hitpoint gets painted.
+>> Using alpha-beta-blending the paint can vary in opacity.
+>
+>> The colour picker works by checking if the raycast hit him and then executing a function
+>> tailored for the colour picker
 >>
+>> ![](https://github.com/user-attachments/assets/15ecf647-4d65-482a-b26e-aa6719684b0e)
+>
+>> The paintgun pointer  is just a flat object that gets repositioned to the hit point
+>> of the raycast and the rotated to be perpendicular to the hitpoint normal vector.
+
 
 > ### Resources
 
