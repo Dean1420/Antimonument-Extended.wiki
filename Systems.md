@@ -144,7 +144,7 @@
 > You can change the paint color by hovering over the color you want, on the color picker object
 > an the paint to select the color
 >
-> ![]https://github.com/user-attachments/assets/f63a0397-b27c-4946-948f-580b417d7c69)
+> ![](https://github.com/user-attachments/assets/f63a0397-b27c-4946-948f-580b417d7c69)
 >
 > The paint gun pointer needs a pointer object and the particle effect from the paint gun to determine
 > the direction the paintgun is pointing.
