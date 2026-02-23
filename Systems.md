@@ -3,6 +3,8 @@
 <br>
 [GLBExportArea](#glbexportarea)
 <br>
+[MovingStatueArms](#movingstatuearms)
+<br>
 [ObjectSlicer](#objectslicer)
 <br>
 [PaintGun](#paintgun)
@@ -83,6 +85,20 @@
 > <br>
 > [A web based 3D-Model viewer that does not require a login](https://modelviewer.dev/editor/)
 
+
+
+
+
+
+
+## MovingStatueArms
+
+> ### How to use it
+
+> ### How it works
+
+> ### Rersources
+> [How to set up animation rigging for a rig](https://youtu.be/v47lmqfrQ9s?si=8IrPz4VIG2z2xpPg)
 
 
 
