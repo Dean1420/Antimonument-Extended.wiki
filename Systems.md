@@ -121,13 +121,19 @@
 > ### How it works
 >> 1. The rig is using the animation rigging unity provides.
 >> This way you can use inverse kinematics to reposition 3 bones based on a target point.
+>>
 >> ![](https://github.com/user-attachments/assets/4644e432-a84d-4e1a-8de8-21aa8d0fd3bb)
+>>
+>> ![](https://github.com/user-attachments/assets/77d00b30-49a3-4ff5-ba39-4163c4cb7cc8)
 >
 >> 2. The target get repositioned based on the players controllers.
 >> For this the vector between the HMD transform and controller transform is calculated.
 >
 >> 3. Afterwards the HMD-Controller-Vector is scaled, rotated and offset based on pre-configured offsets
->> ![](https://github.com/user-attachments/assets/77d00b30-49a3-4ff5-ba39-4163c4cb7cc8)
+>>
+>> ![](https://github.com/user-attachments/assets/1335db54-4ad1-4466-b0ab-a4c47b26ed61)
+
+
 
 
 > ### Rersources
